@@ -48,3 +48,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+def embed_query(question):
+    return embed_text(f"task: search result | query: {question}")
+
+
+def embed_document(text, title="none"):
+    return embed_text(f"title: {title} | text: {text}")
